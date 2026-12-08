@@ -27,5 +27,3 @@ This project explores housing price prediction using Linear Regression. I analyz
 [Basysyar, Fadhil M](https://www.acadlore.com/article/ATAIML/2022_1_1/ataiml010103) - acadlore
 
 [Phelan, Aine](https://ainephelan.github.io/jekyll/update/2019/08/15/predicting-house-sale-prices-with-linear-regression.html) - GitHub
-
-[Proyect in GitHub](https://github.com/EmilioGonzalezTc/Housing_Prices_Prediction)
