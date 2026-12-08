@@ -5,7 +5,6 @@
 >## Table of Contents Example
 * [About the Project](#about_the_project)
 * [Tools](#tools)
-* [Installation Instructions](#installation_instructions)
 * [Contact Information](#contact)
 
 <a class="anchor" id="about_the_project"></a>
